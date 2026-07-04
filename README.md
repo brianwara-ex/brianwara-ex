@@ -1,47 +1,56 @@
 <div align="center">
-  <h1>Hi, I'm Brianwara</h1>
+  <h1>Hi, I'm Brian 👋</h1>
 </div>
 
-<a href="https://github.com/Xorizn">
-  
-![My card name](https://cardivo.vercel.app/api?name=Zee%20Qiang&description=I%27m%20just%20having%20fun%20with%20coding.&image=https://avatars.githubusercontent.com/u/86514883?v=4&backgroundColor=%23ecf0f1&instagram=yiball&github=xorizn&twitter=balaxdh&pattern=leaf&colorPattern=%23eaeaea)
+<a href="https://github.com/brianwara-ex">
+
+![My card name](https://cardivo.vercel.app/api?name=Brian&description=I'm%20an%20Information%20Technology%20student%20who%20enjoys%20building%20software%2C%20exploring%20cybersecurity%2C%20and%20learning%20new%20technologies.&image=https://avatars.githubusercontent.com/u/237664601?v=4&backgroundColor=%23ecf0f1&instagram=iswxra&github=brianwara-ex&linkedin=brian-wara&pattern=leaf&colorPattern=%23eaeaea)
 
 </a>
 
-
 <div align="center">
-  <p><b>IT Student | Based in Indonesia</b></p>
+  <p><b>Information Technology Student | Based in Indonesia 🇮🇩</b></p>
 </div>
 
 ---
 
-## About Me
+## 🚀 About Me
 
-I am a Information Technology student with a strong interest in software development, cybersecurity, and building systems that connect people.
-## Technical Arsenal
+I am an Information Technology student with a strong interest in software development, cybersecurity, and creating technology that makes a meaningful impact. I enjoy learning new tools, solving problems, and continuously improving my skills through personal and collaborative projects.
+
+## 🛠️ Technical Arsenal
 
 Here are the languages and tools I work with:
 
 <br>
+
 <div align="left">
-  <img src="https://img.shields.io/badge/react%20js-%2361DAFB?&style=for-the-badge&logo=react&logoColor=%232E3440"/>
-  <img src="https://img.shields.io/badge/next%20js-%23000000?&style=for-the-badge&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-323330?style=for-the-badge&logo=express&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
 </div>
-<br>
-
-## Let's Connect
-
-I am always open to discussing tech, collaborating on projects, or networking. Feel free to reach out via:
 
 <br>
+
+## 📫 Let's Connect
+
+I'm always open to discussing technology, collaborating on projects, or networking.
+
+<br>
+
 <div align="left">
-  <a href="mailto:marcuzexee@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://t.me/xorizn"><img src="https://img.shields.io/badge/Linkedin-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://line.me/ti/p/M-JEkT8kYt"><img src="https://img.shields.io/badge/Line-00C300?style=for-the-badge&logo=line&logoColor=white" alt="Line" /></a>
+  <a href="mailto:marcuzexee@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/brian-wara">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
+  <a href="https://www.instagram.com/iswxra/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
 </div>
+
 <br>
