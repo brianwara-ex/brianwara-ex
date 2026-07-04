@@ -1,16 +1,47 @@
-## Hi there 👋
+<div align="center">
+  <h1>Hi, I'm Brianwara</h1>
+</div>
 
-<!--
-**brianwara-ex/brianwara-ex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://github.com/Xorizn">
+  
+![My card name](https://cardivo.vercel.app/api?name=Zee%20Qiang&description=I%27m%20just%20having%20fun%20with%20coding.&image=https://avatars.githubusercontent.com/u/86514883?v=4&backgroundColor=%23ecf0f1&instagram=yiball&github=xorizn&twitter=balaxdh&pattern=leaf&colorPattern=%23eaeaea)
 
-Here are some ideas to get you started:
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+<div align="center">
+  <p><b>IT Student | Based in Indonesia</b></p>
+</div>
+
+---
+
+## About Me
+
+I am a Information Technology student with a strong interest in software development, cybersecurity, and building systems that connect people.
+## Technical Arsenal
+
+Here are the languages and tools I work with:
+
+<br>
+<div align="left">
+  <img src="https://img.shields.io/badge/react%20js-%2361DAFB?&style=for-the-badge&logo=react&logoColor=%232E3440"/>
+  <img src="https://img.shields.io/badge/next%20js-%23000000?&style=for-the-badge&logo=next.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-323330?style=for-the-badge&logo=express&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+</div>
+<br>
+
+## Let's Connect
+
+I am always open to discussing tech, collaborating on projects, or networking. Feel free to reach out via:
+
+<br>
+<div align="left">
+  <a href="mailto:marcuzexee@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://t.me/xorizn"><img src="https://img.shields.io/badge/Linkedin-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://line.me/ti/p/M-JEkT8kYt"><img src="https://img.shields.io/badge/Line-00C300?style=for-the-badge&logo=line&logoColor=white" alt="Line" /></a>
+</div>
+<br>
